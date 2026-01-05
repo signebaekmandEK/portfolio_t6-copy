@@ -1,0 +1,102 @@
+.container-1 {
+  cursor: pointer;
+}
+
+#webDialog {
+  border-radius: 30px;
+  padding: 50px;
+  margin: 20px;
+  gap: 20px;
+  color: var(--color-text-dialog);
+  background-color: var(--color-card-bg);
+  justify-self: center;
+  place-self: center;
+  border: 2px solid #402b26;
+  animation-duration: 0.4s;
+  animation-fill-mode: forwards;
+  max-width: 600px;
+}
+::backdrop {
+  background-color: rgba(176, 196, 222, 0.394);
+}
+
+.xctn {
+  box-sizing: border-box;
+  padding: 16px;
+  width: 100%;
+  background-color: red;
+  color: #fff;
+}
+.closebtn {
+  float: right;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.closebtn:hover {
+  color: #000;
+}
+.close-btn::before {
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.close-btn::after {
+  transform: translateY(-50%) rotate(-45deg);
+}
+.close-btn:hover {
+  transition: ease-in;
+}
+
+.box {
+  background-color: var(--color-card-bg);
+  border-radius: 30px;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.button {
+  position: sticky;
+  cursor: pointer;
+  border-radius: 30px;
+  border: 2px solid var(--color-card-border);
+  padding: 20px;
+}
+
+.button:hover {
+  border-radius: 30px;
+  border: 2px solid var(--color-card-border);
+  cursor: pointer;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+dialog h3 {
+  border-radius: 30px;
+  padding: 10px;
+  color: var(--color-h1-2);
+  background-color: var(--color-card-text-bg);
+}
+
+.tekst-dialog {
+  background-color: var(--color-card-text-bg);
+  border-radius: 30px;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 800px) {
+  .dialog {
+    padding: 2rem;
+    border-radius: 30px;
+    border: 2px solid var(--color-card-border);
+    margin: 40px;
+  }
+}

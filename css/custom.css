@@ -1,0 +1,64 @@
+:root {
+  color: var(--color-text);
+  background-color: var(--color-bg);
+
+  /* Body background */
+  --color-bg: #efe6d8;
+
+  /* Menu */
+  --menu-color-text: #000;
+  --menu-color-border: #402b26;
+  --menu-border-radius: solid 30px;
+
+  /* Menu hover active */
+  --hoover-color-text: #f2ede9;
+  --hoover-color-menu-bg: #402b26;
+  --hoover-border-color-menu: #f2ede9;
+
+  /* menu background active */
+  --hoover-bg-color-menu: #efe6d8;
+
+  /* H'ere og baggrunde*/
+  --font-h1-size: 60px;
+  --font-h2-size: 30px;
+  --font-h3-size: 25px;
+
+  --color-h1-1: #401722;
+  --color-h1-2: #5a1f2e;
+  --h1-headline-bg: #bfc7d9;
+
+  --color-h2: #401722;
+  --h2-headline-bg: #f2ede9;
+
+  --color-h3: #f2ede9;
+  --h3-headline-bg: #5a1f2e;
+
+  /* p text */
+  --color-text: #000;
+
+  /* Borders */
+  --border-radius: 30px;
+
+  /* Cards projekter og ddialog */
+  --color-card-bg: #bfc7d9;
+  --color-card-border: #5a1f2e;
+  --color-card-text-bg: #f2ede9;
+
+  /* CTA buttons */
+  --color-btn-bg: #f2ede9;
+  --color-btn-border: #5a1f2e;
+  --color-btn-text: #5a1f2e;
+
+  /* Active CTA buttons */
+  --color-btn-hover-bg: #5a1f2e;
+  --color-btn-hover-border: #f2ede9;
+  --color-btn-hover-text: #f2ede9;
+
+  /* Fonts */
+  --font-family-sans: ui-sans-serif;
+
+  /* --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700; */
+}
